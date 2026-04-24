@@ -3,6 +3,8 @@
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/asset" />
+      <excludeFolder url="file://$MODULE_DIR$/asset/output" />
     </content>
     <orderEntry type="jdk" jdkName="Python 3.12 (contract)" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
